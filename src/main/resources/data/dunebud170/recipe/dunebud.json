@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "SSS",
+        "SHS",
+        "SSS"
+    ],
+    "key": {
+        "S": {
+            "item": "minecraft:sand"
+        },
+        "H": {
+            "item": "dunebud170:sand_heart"
+        }
+    },
+    "result": {
+        "id": "dunebud170:dunebud",
+        "count": 1
+    }
+}

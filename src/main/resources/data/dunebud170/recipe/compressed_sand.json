@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "SSS",
+        "SSS",
+        "SSS"
+    ],
+    "key": {
+        "S": {
+            "item": "minecraft:sand"
+        }
+    },
+    "result": {
+        "id": "dunebud170:compressed_sand",
+        "count": 1
+    }
+}

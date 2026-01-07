@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "SPS",
+        "SHS",
+        "SSS"
+    ],
+    "key": {
+        "S": {
+            "item": "minecraft:sand"
+        },
+        "H": {
+            "item": "dunebud170:sand_heart"
+        },
+        "P": {
+            "item": "minecraft:carved_pumpkin"
+        }
+    },
+    "result": {
+        "id": "dunebud170:sand_golem",
+        "count": 1
+    }
+}

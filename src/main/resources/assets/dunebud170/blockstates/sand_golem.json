@@ -1,0 +1,8 @@
+{
+	"variants": {
+		"facing=north": { "model": "dunebud170:block/sand_golem" },
+		"facing=east": { "model": "dunebud170:block/sand_golem", "y": 90 },
+		"facing=south": { "model": "dunebud170:block/sand_golem", "y": 180 },
+		"facing=west": { "model": "dunebud170:block/sand_golem", "y": 270 }
+	}
+}
